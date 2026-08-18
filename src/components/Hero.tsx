@@ -2,17 +2,18 @@ import { motion } from 'motion/react';
 
 export default function Hero() {
   return (
-    <section className="relative w-full h-screen min-h-[600px] flex items-center justify-center bg-[#f8f8fa] overflow-hidden pt-20">
+    <section className="relative w-full h-[100dvh] min-h-[600px] flex items-center justify-center bg-[#f8f8fa] overflow-hidden pt-20">
       <div className="absolute inset-0 z-0 bg-black">
         <video
           autoPlay
           loop
           muted
           playsInline
-          className="w-full h-full object-cover opacity-80"
+          className="w-full h-full object-contain opacity-80"
+          style={{ objectPosition: 'center center' }}
         >
           {/* TODO: CloudFront로 교체 예정 → https://img-prod.smpay.co.kr/searchm/hero-background.mp4 */}
-          <source src={`${import.meta.env.BASE_URL}logos/hero-background.mp4`} type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}써치엠홍보영상_음악alt_1.mp4`} type="video/mp4" />
         </video>
       </div>
       
