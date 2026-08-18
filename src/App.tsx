@@ -9,6 +9,7 @@ import News from './components/News';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import FloatingBanners from './components/FloatingBanners';
+import EventModal from './components/EventModal';
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
       </main>
       <Footer />
       <FloatingBanners />
+      <EventModal />
     </div>
   );
 }
