@@ -19,7 +19,7 @@ export default function Footer() {
               <span>통신판매업 신고번호: 제 2008-서울강남-1564호</span>
             </div>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-2">
-              <span>서울특별시 강남구 역삼로 156, 2층, 4층 (역삼동 789-7)</span>
+              <span>서울시 강남구 역삼동 708-28 디알스타타워 9층</span>
               <span className="w-[1px] h-3 bg-gray-400 hidden sm:block"></span>
               <span>대표번호 02-3446-7260</span>
               <span className="w-[1px] h-3 bg-gray-400 hidden sm:block"></span>

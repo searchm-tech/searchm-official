@@ -151,7 +151,7 @@ ${formData.message}
           >
             아래 내용을 자세히 작성해주시면 빠른 답변을 드릴 수 있도록 최선을 다하겠습니다.<br/>
             <span className="font-medium mt-2 block text-gray-300">
-              <span className="text-primary">tel</span> 02-2051-5620 <span className="text-gray-600 mx-2">|</span> 
+              <span className="text-primary">tel</span> 02-539-7260{' '}<span className="text-gray-600 mx-2">|</span> 
               <span className="text-primary">E-mail</span> g_mktps@searchm.co.kr
             </span>
           </motion.p>
